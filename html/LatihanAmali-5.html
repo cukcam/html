@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Borang Pendaftaran Pelajar Baharu</title>
+  </head>
+  <body>
+    <h1>Borang Pendaftaran Pelajar Baharu</h1>
+
+    <form action="proses-pendaftaran.php" method="post">
+      <!-- Nama -->
+      <label for="nama">Nama Penuh:</label><br />
+      <input type="text" id="nama" name="nama" required /><br /><br />
+
+      <!-- Emel -->
+      <label for="emel">Emel:</label><br />
+      <input type="email" id="emel" name="emel" required /><br /><br />
+
+      <!-- Umur -->
+      <label for="umur">Umur:</label><br />
+      <input type="number" id="umur" name="umur" min="1" required /><br /><br />
+
+      <!-- Jantina -->
+      <label for="jantina">Jantina:</label><br />
+      <select id="jantina" name="jantina" required>
+        <option value="">-- Sila Pilih --</option>
+        <option value="lelaki">Lelaki</option>
+        <option value="perempuan">Perempuan</option></select
+      ><br /><br />
+
+      <!-- Negeri -->
+      <label for="negeri">Negeri:</label><br />
+      <select id="negeri" name="negeri" required>
+        <option value="">-- Sila Pilih --</option>
+        <option value="selangor">Selangor</option>
+        <option value="johor">Johor</option>
+        <option value="kedah">Kedah</option>
+        <option value="sabah">Sabah</option>
+        <option value="sarawak">Sarawak</option></select
+      ><br /><br />
+
+      <!-- Kursus Diminati -->
+      <label for="kursus">Kursus Diminati:</label><br />
+      <select id="kursus" name="kursus" required>
+        <option value="">-- Sila Pilih --</option>
+        <option value="mekatronik">Teknologi Mekatronik</option>
+        <option value="ict">Teknologi Maklumat</option>
+        <option value="elektrik">Elektrik Industri</option></select
+      ><br /><br />
+
+      <!-- Komen -->
+      <label for="komen">Komen / Maklum Balas:</label><br />
+      <textarea
+        id="komen"
+        name="komen"
+        rows="4"
+        cols="40"
+        placeholder="Tulis apa-apa maklumat tambahan di sini..."
+      ></textarea
+      ><br /><br />
+
+      <!-- Checkbox Persetujuan -->
+      <input type="checkbox" id="setuju" name="setuju" required />
+      <label for="setuju">Saya bersetuju dengan terma dan syarat</label
+      ><br /><br />
+
+      <!-- Butang -->
+      <button type="submit">Hantar</button>
+      <button type="reset">Reset</button>
+    </form>
+  </body>
+</html>
